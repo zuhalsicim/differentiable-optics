@@ -3,7 +3,7 @@ name = "differentiable-optics"
 version = "1.0.1"
 description = "Scalar wave propagation in JAX, checked against exact Gaussian-beam answers, and phase-mask design by gradient against Gerchberg-Saxton."
 requires-python = ">=3.12"
-license = { text = "MIT" }
+license = { text = "Apache-2.0" }
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

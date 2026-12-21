@@ -1,3 +1,5 @@
+> **Archived note:** Active development moved into [invaria v1.1.0](https://github.com/zuhalsicim/invaria) (`optics.nyquist_propagation` and `invaria.adapters.tesseract`).
+
 # differentiable-optics
 
 <p align="left">
